@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tems Foods - Sagamu, Ogun State</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    /* Custom scrollbar for better look */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f3f4f6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background-color: #f97316; /* orange-500 */
+      border-radius: 10px;
+      border: 2px solid #f3f4f6;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="text-orange-600 font-extrabold text-xl">Tems Foods</a>
+        <ul class="hidden md:flex space-x-8 text-gray-700 font-semibold">
+          <li><a href="#home" class="hover:text-orange-600 transition">Home</a></li>
+          <li><a href="#about" class="hover:text-orange-600 transition">About Us</a></li>
+          <li><a href="#foods" class="hover:text-orange-600 transition">Foods</a></li>
+          <li><a href="#contact" class="hover:text-orange-600 transition">Contact</a></li>
+        </ul>
+        <!-- Mobile menu button -->
+        <div class="md:hidden">
+          <button id="menu-btn" aria-label="Toggle menu" class="focus:outline-none">
+            <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" >
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+      <ul class="flex flex-col space-y-2 px-6 py-4 text-gray-700 font-semibold">
+        <li><a href="#home" class="block hover:text-orange-600 transition">Home</a></li>
+        <li><a href="#about" class="block hover:text-orange-600 transition">About Us</a></li>
+        <li><a href="#foods" class="block hover:text-orange-600 transition">Foods</a></li>
+        <li><a href="#contact" class="block hover:text-orange-600 transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Spacer for fixed nav -->
+  <div class="h-16"></div>
+
+  <!-- Header / Hero -->
+  <header id="home" class="bg-gradient-to-r from-orange-500 to-yellow-400 text-white">
+    <div class="max-w-7xl mx-auto px-6 py-16 text-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4 drop-shadow-lg">Tems Foods</h1>
+      <p class="text-lg md:text-xl max-w-3xl mx-auto mb-6 font-semibold drop-shadow-md">
+        Biggest Restaurant in Sagamu, Ogun State for delicious Nigerian foods & snacks. We deliver nationwide and beyond!
+      </p>
+      <a href="#contact" class="inline-block bg-white text-orange-600 font-bold px-6 py-3 rounded-lg shadow-lg hover:bg-orange-50 transition">
+        Contact Us
+      </a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-7xl mx-auto px-6 py-16 scroll-mt-20">
+    <h2 class="text-3xl font-bold text-orange-600 mb-6 text-center">About Tems Foods</h2>
+    <p class="max-w-4xl mx-auto text-center text-gray-700 text-lg leading-relaxed">
+      Tems Foods is a well-known food business based in Sagamu, Ogun State, Nigeria. We specialize in authentic Nigerian dishes such as <span class="font-semibold">Jollof Rice, Amala, Semolina</span>, and a variety of delicious snacks. Our commitment to quality and taste has made us a favorite in the community.
+    </p>
+    <p class="max-w-4xl mx-auto text-center text-gray-700 text-lg leading-relaxed mt-4">
+      We proudly deliver not only within Nigeria but also internationally. Tems Foods also creates job opportunities for locals, including bike riders for delivery and customer service staff, helping to empower our community.
+    </p>
+  </section>
+
+  <!-- Foods & Snacks -->
+  <section id="foods" class="bg-orange-50 py-16 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-orange-600 mb-10 text-center">Our Delicious Menu</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1604908177522-0a3a7a7a7a7a?auto=format&fit=crop&w=400&q=80" alt="Jollof Rice" class="mx-auto mb-4 rounded-lg h-40 object-cover" />
+          <h3 class="text-xl font-semibold text-orange-600 mb-2">Jollof Rice</h3>
+          <p class="text-gray-600">Spicy, flavorful and perfectly cooked Nigerian jollof rice.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1617191517923-3a7a7a7a7a7a?auto=format&fit=crop&w=400&q=80" alt="Amala" class="mx-auto mb-4 rounded-lg h-40 object-cover" />
+          <h3 class="text-xl font-semibold text-orange-600 mb-2">Amala</h3>
+          <p class="text-gray-600">Traditional yam flour delicacy served with rich soups.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=400&q=80" alt="Semolina" class="mx-auto mb-4 rounded-lg h-40 object-cover" />
+          <h3 class="text-xl font-semibold text-orange-600 mb-2">Semolina</h3>
+          <p class="text-gray-600">Smooth and soft semolina served with tasty Nigerian soups.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6 text-center hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb30?auto=format&fit=crop&w=400&q=80" alt="Snacks" class="mx-auto mb-4 rounded-lg h-40 object-cover" />
+          <h3 class="text-xl font-semibold text-orange-600 mb-2">Snacks</h3>
+          <p class="text-gray-600">Wide variety of tasty Nigerian snacks to satisfy your cravings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branches -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-orange-600 mb-10 text-center">Our Branches</h2>
+    <div class="max-w-4xl mx-auto space-y-8">
+      <div class="bg-white rounded-lg shadow p-6 flex items-center space-x-6 hover:shadow-lg transition">
+        <div class="text-orange-600 text-4xl">
+          📍
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">Conference, Sagamu, Ogun State</h3>
+          <p class="text-gray-600 mt-1">Our main branch located in the heart of Sagamu.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-lg shadow p-6 flex items-center space-x-6 hover:shadow-lg transition">
+        <div class="text-orange-600 text-4xl">
+          📍
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">Sabo, Sagamu, Ogun State</h3>
+          <p class="text-gray-600 mt-1">Conveniently serving customers in the Sabo area.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-lg shadow p-6 flex items-center space-x-6 hover:shadow-lg transition">
+        <div class="text-orange-600 text-4xl">
+          📍
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">GRA, Sagamu, Ogun State</h3>
+          <p class="text-gray-600 mt-1">Our branch in the Government Reserved Area for easy access.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Delivery & Jobs -->
+  <section class="bg-orange-50 py-16">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-orange-600 mb-6">Delivery & Job Opportunities</h2>
+      <p class="max-w-3xl mx-auto text-gray-700 text-lg leading-relaxed mb-6">
+        Tems Foods delivers your favorite meals anywhere in Nigeria and even outside the country. We ensure your food arrives fresh and on time.
+      </p>
+      <p class="max-w-3xl mx-auto text-gray-700 text-lg leading-relaxed">
+        We also create job opportunities for locals including bike riders who deliver orders and customer service staff who attend to you with care and professionalism.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-7xl mx-auto px-6 py-16 scroll-mt-20">
+    <h2 class="text-3xl font-bold text-orange-600 mb-10 text-center">Get in Touch</h2>
+    <div class="max-w-3xl mx-auto bg-white rounded-lg shadow p-8">
+      <form class="space-y-6" action="mailto:abioduntoheeb149@gmail.com" method="POST" enctype="text/plain" onsubmit="alert('Thank you for reaching out! We will get back to you soon.');">
+        <div>
+          <label for="name" class="block text-gray-700 font-semibold mb-2">Name</label>
+          <input type="text" id="name" name="Name" required class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-400" />
+        </div>
+        <div>
+          <label for="email" class="block text-gray-700 font-semibold mb-2">Email</label>
+          <input type="email" id="email" name="Email" required class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-400" />
+        </div>
+        <div>
+          <label for="message" class="block text-gray-700 font-semibold mb-2">Message</label>
+          <textarea id="message" name="Message" rows="4" required class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-400"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-orange-500 text-white font-bold py-3 rounded-md hover:bg-orange-600 transition">
+          Send Message
+        </button>
+      </form>
+      <div class="mt-8 text-center text-gray-700">
+        <p class="mb-2"><span class="font-semibold">Phone:</span> <a href="tel:+2349031539724" class="text-orange-600 hover:underline">0903 153 9724</a></p>
+        <p><span class="font-semibold">Email:</span> <a href="mailto:abioduntoheeb149@gmail.com" class="text-orange-600 hover:underline">abioduntoheeb149@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-orange-600 text-orange-100 py-6 text-center text-sm">
+    &copy; 2024 Tems Foods. All rights reserved. Proudly serving Sagamu, Ogun State, Nigeria.
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+
+</body>
+</html>
